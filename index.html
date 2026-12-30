@@ -1,0 +1,121 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>NekoMatcha Café · Receipts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f2;color:#21392c;font:16px Arial,sans-serif}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #dfe3d9;border-radius:13px;padding:12px 16px;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px}button:hover{border-color:#75917a}button:active{transform:scale(.98)}button:disabled{opacity:.45;cursor:default}svg{width:21px;height:21px;vertical-align:middle}header{background:white;border-bottom:1px solid #e2e5db}header div,main{max-width:1380px;margin:auto;padding:0 4%;display:flex;align-items:center;gap:10px}header div{height:78px;font-size:23px;letter-spacing:-1px}header button{margin-left:auto}header svg:first-child.logo{width:44px;height:44px}main{display:grid;grid-template-columns:1fr 355px;align-items:start;gap:36px;padding-block:34px}section{min-width:0}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}h1,h2,h3{margin:0;letter-spacing:-.04em}h1{font-size:32px}h2{font-size:23px}.search{display:flex;align-items:center;gap:8px;background:white;border:1px solid #dee2d9;border-radius:24px;padding:11px 15px;width:45%;max-width:280px;color:#677269}input{min-width:0;width:100%;border:0;background:none;outline:0}.search:focus-within{border-color:#345a42}nav{display:flex;gap:8px;overflow:auto;padding:22px 0;scrollbar-width:none}nav button{white-space:nowrap;border-radius:25px}.active,.primary{background:#244f39;color:white;border-color:#244f39}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:16px}.card{display:block;text-align:left;padding:0;overflow:hidden;border-radius:18px;box-shadow:0 2px 3px #29391705}.art{display:block;width:100%;height:146px}.info{display:block;padding:15px;font-size:16px;line-height:1.25}.info strong{display:block;min-height:40px;letter-spacing:-.35px}.info .row{margin-top:8px;color:#426446}.plus{border-radius:50%;display:grid;place-items:center;background:#edf3e7;width:33px;height:33px;font:23px Arial}.card:hover .plus{background:#244f39;color:white}aside{position:sticky;top:18px;background:#eaeee3;border-radius:22px;padding:22px;max-height:calc(100dvh - 36px);overflow:auto}.paper{background:white;padding:19px;margin:20px 0;position:relative;border-radius:6px 6px 0 0}.paper:after{content:'';position:absolute;top:100%;left:0;width:100%;height:7px;background:linear-gradient(135deg,white 50%,transparent 51%) 0 0/14px 7px,linear-gradient(-135deg,white 50%,transparent 51%) 0 0/14px 7px}.stamp{text-align:center;margin:3px 0 16px}.stamp svg{display:block;width:36px;height:57px;margin:0 auto 6px}.paper:has(.empty) .stamp{display:none}.empty{text-align:center;padding:38px 0}.empty svg{display:block;width:112px;height:100px;margin:0 auto 14px}small,p{color:#657168;font-size:14px;line-height:1.5}small{display:block;margin-top:4px}.total{border-top:2px dashed #dfe4da;padding-top:18px;margin-top:12px;font-size:20px;font-weight:bold}.primary{width:100%;padding:16px;font-size:16px}.bare{border:0;background:none;padding:8px;color:#546457}.line{padding:12px 0}.step{display:flex;align-items:center;gap:13px}.step button{padding:6px;width:34px;height:34px;font-size:19px;border-radius:10px}.line .step{margin-top:10px}.line+.line{border-top:1px solid #eee}dialog{width:min(420px,95vw);padding:23px;border:0;border-radius:22px;color:inherit;max-height:93dvh}dialog::backdrop{background:#15271fb0}dialog .row{margin-bottom:17px}dialog label{display:block;font-size:14px;font-weight:bold;margin:18px 0}select{display:block;width:100%;border:1px solid #ced8ca;border-radius:10px;padding:12px;background:white;margin-top:7px;font-size:16px;font-weight:400}a{color:#285438}#mobile,#back,#print{display:none}#method{margin:8px auto 0}.muted{font-weight:400;color:#687763}#reset{margin-left:auto}
+@media(max-width:950px){main{gap:18px;grid-template-columns:1fr 312px;padding-inline:3%}.grid{grid-template-columns:repeat(2,1fr)}aside{padding:16px}nav button{padding:11px}}
+@media(max-width:760px){header div{height:65px;font-size:20px}header button{padding:10px}main{display:block;padding:22px 4% 110px}h1{font-size:27px}.search{width:53%}.grid{gap:11px}.art{height:124px}.info{padding:12px;font-size:15px}.info strong{min-height:38px}nav{padding:17px 0}aside{display:none;position:fixed;inset:0;z-index:3;border-radius:0;max-height:100dvh;padding:22px}body.open aside{display:block}body.open{overflow:hidden}#mobile{display:block;position:fixed;bottom:0;left:0;right:0;background:white;padding:12px 4% max(12px,env(safe-area-inset-bottom));box-shadow:0 -3px 18px #2221}#mobile button{justify-content:space-between}#back{display:flex}}
+@media print{#print svg{display:block;width:10mm;height:16mm;margin:0 auto 1mm}#slip{font:inherit;margin:0}}@media print{@page{margin:0}body>*:not(#print){display:none!important}body.open,body{background:white;overflow:visible}#print{display:block;margin:2mm 0 4mm 4mm;width:48mm;color:black;font:bold 8.3pt/1.4 monospace;white-space:pre}}
+</style>
+<header><div id=brand><b>NekoMatcha</b><button id=settings onclick="setup()">Printer setup</button></div></header>
+<main><section><div class=row><h1>Drinks</h1><label class=search id=search><input type=search id=query placeholder="Search drinks" aria-label="Search drinks" oninput="menu()"></label></div><nav id=tabs></nav><div class=grid id=cards></div></section>
+<aside><div class=row><button class=bare id=back onclick="document.body.classList.remove('open')">‹ Menu</button><h2>Receipt</h2><button id=reset class=bare onclick="clearAll()">Clear</button></div><div class=paper><div class=stamp><svg aria-label="NekoMatcha cat" viewBox="0 0 112 178" xmlns="http://www.w3.org/2000/svg"><polygon fill="black" points="32,53 38,3 56,25 87,24 100,0 111,51 89,79 99,130 81,177 16,177 11,137 14,132 2,116 0,85 10,57 33,78 28,91 35,76"/><polygon fill="white" points="36,49 41,12 53,29 87,27 98,9 105,49 81,62 65,63 39,59 55,30"/><polygon fill="black" points="36,49 41,12 44,30"/><polygon fill="white" points="39,62 65,66 52,80"/><polygon fill="white" points="84,64 105,54 89,75"/><polygon fill="white" points="55,81 67,66 71,72 75,65 86,81"/><polygon fill="white" points="41,87 44,119 50,86 85,90 90,132 72,144 80,144 74,173 69,173 69,141 52,134 60,173 54,173 31,134 16,130 37,160 25,155 19,171 15,138 18,133 5,114 3,86 13,93 18,119 22,110 30,95 19,121 20,126"/><polygon fill="white" points="5,84 11,64 15,89"/><polygon fill="white" points="12,64 28,79 19,90"/><polygon fill="white" points="5,88 16,99 18,111 8,108 19,122 17,128 5,114"/><polygon fill="white" points="22,99 29,82 27,96"/></svg><b>NekoMatcha Cafe</b></div><div id=paper></div></div><button class=primary id=send onclick="output()">Print receipt</button><button class=bare id=method onclick="setup()"></button></aside></main>
+<div id=mobile><button class=primary id=review onclick="document.body.classList.add('open')"></button></div>
+<dialog id=modal></dialog><div id=print><svg aria-label="NekoMatcha cat" viewBox="0 0 112 178" xmlns="http://www.w3.org/2000/svg"><polygon fill="black" points="32,53 38,3 56,25 87,24 100,0 111,51 89,79 99,130 81,177 16,177 11,137 14,132 2,116 0,85 10,57 33,78 28,91 35,76"/><polygon fill="white" points="36,49 41,12 53,29 87,27 98,9 105,49 81,62 65,63 39,59 55,30"/><polygon fill="black" points="36,49 41,12 44,30"/><polygon fill="white" points="39,62 65,66 52,80"/><polygon fill="white" points="84,64 105,54 89,75"/><polygon fill="white" points="55,81 67,66 71,72 75,65 86,81"/><polygon fill="white" points="41,87 44,119 50,86 85,90 90,132 72,144 80,144 74,173 69,173 69,141 52,134 60,173 54,173 31,134 16,130 37,160 25,155 19,171 15,138 18,133 5,114 3,86 13,93 18,119 22,110 30,95 19,121 20,126"/><polygon fill="white" points="5,84 11,64 15,89"/><polygon fill="white" points="12,64 28,79 19,90"/><polygon fill="white" points="5,88 16,99 18,111 8,108 19,122 17,128 5,114"/><polygon fill="white" points="22,99 29,82 27,96"/></svg><pre id=slip></pre></div>
+<script>
+const $=id=>document.getElementById(id)
+const icon=d=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'
+const printer=icon('M6 9V3H18V9M6 17H3V9H21V17H18M6 14H18V21H6ZM17 11.5H18')
+const cat='<path d="M5 17L6 4 15 10Q20 9 25 10L34 4 35 17Q40 35 20 35T5 17Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 19v2m16-2v2M16 25q2 3 4 0 2 3 4 0m-5-3h2" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
+$('brand').insertAdjacentHTML('afterbegin','<svg class=logo viewBox="0 0 40 40">'+cat+'</svg>')
+$('settings').insertAdjacentHTML('afterbegin',printer)
+$('send').insertAdjacentHTML('afterbegin',printer)
+$('search').insertAdjacentHTML('afterbegin',icon('M17 10a7 7 0 1 0 0 .01M15 15L21 21'))
+const categories=['All','Matcha','Cloud Series','Coffee','Non-coffee']
+const drinks=[
+['NekoMatcha Latte',110,210],['Spanish Matcha Latte',120,220],['London Fog',120,220],['Sakura Matcha Latte',130,230],['Banana Matcha Latte',130,230],['Dirty Matcha',150,250],
+['Mango Cloud Matcha',130,230],['Sea Salt Matcha Latte',140,240],['Maple Sea Salt Matcha',150,250],['Sakura Cloud Matcha',150,250],['Banana & Cinnamon Cloud',160,260],['Kinako Hojicha Latte',null,250],
+['Sea Salt Caramel Latte',190],['Lotus Biscoff Latte',200],['Bueno Latte',200],['Caramel Macchiato',180],['Toasted Hazelnut Latte',180],['Spanish Latte',160],['Vietnamese Latte',160],['Mocha Latte',150],['Cafe Latte',140],['Cafe Americano',115],
+['NekoChoco Bliss',160],['Yuzu Honey Black Tea',150],['Hana Berry Red Tea',160],['Golden Citrus Ginger Tea',160],['Hojicha Latte',190]]
+function art(i){
+const [bg,base,top]=(['e5edd7 fff5d9 64883e','f6e9d4 eac28e 537832','ebe6f2 d1bddd 75924f','f9e3e6 f19cab 628541','f9efcf f7d277 628438','efdfd1 698e43 784126','ffedcb ffc460 73873b','e0eee4 86ad5e 476d30','f3e4ce dca465 638244','fbe4e6 e78f97 7f984d','fff1d3 eeb955 849743','eee0cd c79766 906043'][i]||(['eddccc b17953 5e321e','ffedca fac552 b76715','f4dce2 f89998 a42649','fff1cd faba45 d78f29','f6e6d7 dbb588 875737'][i-22])||['f3e3d3 eac495 80421e','f6e7d6 c48951 744127','efe0d9 d69b75 593123'][i%3]).split(' ')
+return `<svg class=art style="background:#${bg}" viewBox="0 0 200 150">
+<defs><linearGradient id="d${i}" x2="0" y2="1"><stop stop-color="#${top}"/><stop offset=".32" stop-color="#${top}"/><stop offset=".74" stop-color="#${base}"/><stop offset="1" stop-color="#${base}"/></linearGradient><linearGradient id="g${i}"><stop stop-opacity=".12"/><stop offset=".12" stop-color="white" stop-opacity=".38"/><stop offset=".28" stop-color="white" stop-opacity="0"/><stop offset=".8" stop-opacity=".06"/><stop offset="1" stop-color="white" stop-opacity=".5"/></linearGradient></defs>
+<ellipse cx="105" cy="133" rx="43" ry="6" fill="#482908" opacity=".12"/>
+<path d="M110 54L124 10" stroke="#435741" stroke-width="7"/><path d="M62 41L71 126Q100 137 129 126L138 41Z" fill="url(#d${i})"/>
+<path d="M68 83Q82 97 96 80T133 80L129 123Q100 136 72 124Z" fill="#${base}" opacity=".52"/>
+<ellipse cx="100" cy="41" rx="38" ry="10" fill="#${top}"/>
+${[74,91,108,121].map((x,j)=>`<rect x="${x}" y="${35+j%2*7}" width="14" height="13" rx="4" transform="rotate(${j%2?21:-23} ${x} 40)" fill="white" opacity=".32" stroke="white" stroke-width="2"/>`).join('')}
+${i>=6&&i<=13?'<path d="M63 40Q100 21 137 40L136 58Q122 53 112 60T90 59T64 60Z" fill="#fff8e6"/>':''}
+<path d="M62 41L71 126Q100 137 129 126L138 41Z" stroke="#fff" stroke-width="2" fill="url(#g${i})"/>
+<ellipse cx="100" cy="41" rx="40" ry="10" fill="none" stroke="white" stroke-width="3"/>
+<g transform="translate(85 69) scale(.75)" color="#253725">${cat}</g></svg>`}
+let category=0,cart=[],mode=/Android/i.test(navigator.userAgent)?'RawBT':'System print'
+try{mode=localStorage.nekoMode||mode;cart=JSON.parse(sessionStorage.nekoCart||'[]')}catch{}
+function menu(){
+$('tabs').innerHTML=categories.map((c,i)=>`<button class="${category===i?'active':''}" onclick="category=${i};menu()">${c}</button>`).join('')
+$('cards').innerHTML=drinks.map(([name,p,c],i)=>category&&category!==(i<6?1:i<12?2:i<22?3:4)||!name.toLowerCase().includes($('query').value.trim().toLowerCase())?'':`<button class=card onclick="choose(${i})">${art(i)}<span class=info><strong>${name}</strong><span class=row><span>${p&&c?'<span class=muted>From </span>':''}₱${p||c}</span><span class=plus>+</span></span></span></button>`).join('')||'<p>No matching drinks in this category.</p>'
+}
+const modal=$('modal')
+function show(title,html){
+modal.innerHTML=`<div class=row><h2>${title}</h2><button class=bare aria-label="Close" onclick="modal.close()">✕</button></div>`+html
+modal.showModal()
+}
+function select(label,id,items){return '<label>'+label+'<select id="'+id+'" onchange="update()">'+items.map(([label,value])=>`<option value="${value}">${label}</option>`).join('')+'</select></label>'}
+function variants([name,p,c]){
+let options=[]
+if(p){let prefix=c?'Classic · ':''
+options.push([prefix+'Regular',p],[prefix+'Grande',p+20])}
+if(c)options.push(['Ceremonial',c])
+return options
+}
+let draft
+function choose(i){
+let [name,p,c]=drinks[i],options=variants(drinks[i])
+show(name,select(c?'Matcha option':'Size','size',options.map(([s,v])=>[s+' — ₱'+v,v]))+
+select('Milk','milk',[['Standard',0],['Oat milk +₱30',30]])+
+(i<12?select('Shot','shot',[['Starter',0],['Lover +₱30',30],['Pro +₱40',40],['Master +₱50',50]]):i<22?select('Extra espresso','shot',[['None',0],['Neko +₱30',30],['Viet +₱40',40]]):'')+
+'<button class=primary id=add onclick="addDrink()"></button>')
+draft={name,options};update()
+}
+function update(){
+let [kind,price]=draft.options[$('size').selectedIndex],details=[kind]
+if(+$('milk').value){price+=30;details.push('Oat milk +30')}
+if($('shot')&&+$('shot').value){price+=+$('shot').value;details.push($('shot').selectedOptions[0].text.replace('₱','')+' shot')}
+draft.item={name:draft.name,details,price,qty:1}
+$('add').textContent='Add to receipt · ₱'+price
+}
+function addDrink(){
+let x=draft.item,old=cart.find(y=>y.name===x.name&&String(y.details)===String(x.details))
+if(old)old.qty++;else cart.push(x)
+modal.close();render()
+}
+function adjust(i,n){cart[i].qty+=n;if(!cart[i].qty)cart.splice(i,1);render()}
+function clearAll(){show('Clear receipt?','<p>This removes all drinks from this receipt.</p><button class=primary onclick="cart=[];modal.close();document.body.classList.remove(\'open\');render()">Clear receipt</button>')}
+function total(){return cart.reduce((s,x)=>s+x.qty*x.price,0)}
+function render(){
+try{sessionStorage.nekoCart=JSON.stringify(cart)}catch{}
+$('send').disabled=$('reset').disabled=!cart.length
+$('method').textContent=mode+' · 58 mm'
+$('paper').innerHTML=(cart.length?cart.map(({name,price,details,qty},i)=>`<div class=line><div class=row><b>${name}</b><b>₱${qty*price}</b></div><small>${details.join(' · ')}<br>₱${price} each</small><div class=step><button aria-label="Decrease ${name}" onclick="adjust(${i},-1)">−</button>${qty}<button aria-label="Increase ${name}" onclick="adjust(${i},1)">+</button></div></div>`).join(''):`<div class=empty><svg viewBox="0 0 100 90"><circle cx="50" cy="45" r="42" fill="#eff3e7"/><g transform="translate(25 8) scale(1.25)" color="#4a654b">${cat}</g><path d="M17 42H83L76 76H24Z" fill="#b7cf94" stroke="#4a654b" stroke-width="2.5"/><g fill="#fff" stroke="#4a654b" stroke-width="2.5"><rect x="28" y="37" width="13" height="13" rx="6"/><rect x="59" y="37" width="13" height="13" rx="6"/></g><path d="M50 68Q32 55 45 55L50 58Q60 50 60 60Z" fill="#fff"/></svg><b>No drinks yet</b><small>Tap a drink to add it here.</small></div>`)+`<div class="row total"><b>Total</b><b>₱${total()}</b></div>`
+if(cart.length)$('paper').insertAdjacentHTML('beforeend','<div style="text-align:center;font-size:13px;line-height:1.5;margin-top:16px;font-weight:700">'+notice.join('<br>')+'</div>')
+$('review').innerHTML='<span>'+printer+' &nbsp; View receipt ('+cart.reduce((s,x)=>s+x.qty,0)+')</span><span>₱'+total()+'</span>'
+}
+function setup(){
+show('Printer setup',`<b>EG-582BT · 58 mm</b><p>On Android, pair the printer in Bluetooth settings. Install <a href="https://play.google.com/store/apps/details?id=ru.a402d.rawbtprinter" target="_blank" rel="noopener">RawBT</a>, select the paired printer there and try its test page. Use Chrome to open this app.</p><p>For system printing, choose your printer’s 58 mm paper and disable headers and footers.</p><label>Print using<select onchange="mode=this.value;try{localStorage.nekoMode=mode}catch{}render()"><option ${mode==='RawBT'?'selected':''}>RawBT</option><option ${mode==='System print'?'selected':''}>System print</option></select></label><button class=primary onclick="modal.close();output(true)">${printer} Test print</button><button class=bare style="margin:8px auto" onclick="modal.close()">Done</button>`)
+}
+const notice=['NOT AN OFFICIAL RECEIPT','THIS DOCUMENT IS NOT VALID','FOR CLAIM OF INPUT TAX.']
+function receipt(test,raw=false){
+const center=s=>' '.repeat(Math.max(0,Math.floor((32-s.length)/2)))+s,rule='-'.repeat(32)
+let lines=[center('NekoMatcha Cafe'),center(test?'TEST PRINT':'ORDER SLIP'),center(new Date().toLocaleString('en-US',{timeZone:'Asia/Manila',dateStyle:'medium',timeStyle:'short'}).replace(/[^ -~]/g,' ')),rule]
+if(test)lines.push('12345678901234567890123456789012',center('58 mm / 32 columns'))
+else{
+for(let x of cart){
+let name=x.qty+' x '+x.name
+while(name.length>32){let split=name.lastIndexOf(' ',32);lines.push(name.slice(0,split));name='  '+name.slice(split+1)}
+lines.push(name,...x.details.map(d=>'  '+d.replace('·','-')),'  '+('PHP '+x.price+' each').padEnd(18)+String(x.price*x.qty).padStart(12),'')
+}
+lines.push(rule,'TOTAL PHP'+String(total()).padStart(23))
+}
+const warning=notice.map(center).join('\n')
+return [...lines,rule,center('Thank you!'),rule,raw?'\x1bE\x01'+warning+'\x1bE\x00':warning,'','','',''].join('\n')
+}
+// ESC/POS centered 80 x 128 monochrome raster, then restore left alignment.
+const logoBytes='\x1ba\x01\x1dv0\x00\x0a\x00\x80\x00'+atob('AAAAAAAAAAABAAAAAAAAAAAAAQAAAAAAAAAAAAMAAAAAEAAAAAADAAAAABgAAAAABwAAAAAcAAAAAA+AAAAAHgAAAAAPgAAAAB8AAAAAG4AAAAA/AAAAABuAAAAAO4AAAAAxgAAAAD3AAAAAMcAAAAA94AAAAGHAAAAAPPAAAABBwAAAADxwAAAAwcAAAAA8eAAAAIHgAAAAPDwAAAEA4AAAAH4eAAADAOAAAAB+DwAf/gDgAAAAfg////4A4AAAAH4H///gAPAAAAB+A8AAAADwAAAAfgAAAAAAcAAAAH4CAAAAAHAAAAB+BAAAAABwAAAA/AwAAAAAeAAAAPwYAAAAAHgAAAD4MAAAAAA4AAAA+HAAAAAAOAAAAPDgAAAAADwAAADx4AAAAAA8AAAA88AAAAAAPAAAAOfAAAAAADwAAAHvgAAAAAAcAAAB34AAAAAAHgAAAf8AAAAAAB4AAAH/AAAAAAA+AAAB/gAAAAAA/gAAAfwAAAAAA/wAAAH8AAAAAAf8AAAB+AAAAAAfuAAAAfgAAAAAfjABAAHwAAAAAfhgAYAB/AAAAAfg4APAAP/4AAAfgcAD4AD3/+AD/gOAB/AA+A////ADAAf4APgAP//wBgAGvgD8AAP7+A4ADo8A/gAGcfgcAA7HgP8ADHD8GAAMQ8B/ABgg/DAAHEHgf4AwAH5gABxA8H/AcAA+4AAcYHh/4GAAP8AAOGA8f+DAAB+AADhgHv/xgAAPAAA4IA7/+wAADwAAcDAf//8AAAcAAHAwP///////AADwMHX//////wAA+Dh///////8AAP44+///////gADPme//8Af//4AAx/vv/+AAA/+AAMH/z/PgAAAHgADA/8/j4AAAB4AA4H+P4+AAAAfAAOB/n8PgAAAHwABgP5/DwAAAB8AAYD8/g8AAAAfAAGAf/4PAAAAHwABgD+8DwAAAA+AAYA//A8AAAAPgAGAP3gPAAAAD4ABgD94DgAAAA+AAYA+8AYAAAAPgAGAPvAGAAAAD8ABgB3gBgAAAA/AAYAdwAYAAAAPwAGAOcAEAAAAB8ABwDuABAAAAAfAAcAzgAQAAAAHwAHANwAEAAAAB+AA4BcABAAAAAfgAHAOAAQAAAAH4ABwDgAAAAAAB+AAOAwAAAAAAAfgABwMAAAAAAAH8AAMCAAAAAAAA/AADggAAAAAAAPwAAcAAAAAAAAD8AADAAAAAAAAA/AAAYAAAAAAAAP4AAHwAAAAAAAD8AAA/wAAAAAAA/AAAf/gAAAAAA/wAAHP+AAYAAAf4AADh/gADgAAf+AAA4f8AA/AAP/gAAOD/AAP8AP/wAADgf4AD/4H/8AAA4H/AA/+H/+AAAOA/wAH/j//gAABgH+AB/4B/4AAAYA/gAf+Af8AAAHAP8AH/gH/AAABwB/gB/4D/gAAAcAP4AP+A/4AAAHAD/AD/gP+AAABwAfwA/4D/AAAAcAD+AP+A/wAAADAw/gD/gf8AAAAwfH8Af4H+AAAAOH+/gH+B/gAAADj//4B/gfwAAAA4///Af4H8AAAAOP//wH+D/AAAADn//+A/g/gAAAA5///wP4P4AAAAGf//8D+D+AAAABv///g/h/AAAAAb///4P4fwAAAAH////B+H4AAAAB////4fh+AAAAAf///////gAAAAH///////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=')+'\x1ba\x00'
+function output(test=false){
+if(!test&&!cart.length)return
+const str=receipt(test,mode==='RawBT')
+if(mode!=='RawBT')$('slip').textContent=str
+if(mode==='RawBT')location.href='intent:base64,'+btoa('\x1b@'+logoBytes+str)+'#Intent;scheme=rawbt;package=ru.a402d.rawbtprinter;end;'
+else window.print()
+}
+menu();render()
+</script></html>
